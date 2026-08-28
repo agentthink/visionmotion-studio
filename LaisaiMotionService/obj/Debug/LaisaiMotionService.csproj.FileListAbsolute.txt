@@ -1,0 +1,8 @@
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\bin\Debug\LTSMC.dll
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\bin\Debug\LaisaiMotionService.exe.config
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\bin\Debug\LaisaiMotionService.exe
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\bin\Debug\LaisaiMotionService.pdb
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\obj\Debug\LaisaiMotionService.csproj.AssemblyReference.cache
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\obj\Debug\LaisaiMotionService.csproj.CoreCompileInputs.cache
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\obj\Debug\LaisaiMotionService.exe
+D:\VisualStudio\上位机跟练案例\视觉引导运控\LaisaiMotionService\obj\Debug\LaisaiMotionService.pdb

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsFormsApp", "WindowsFormsApp\WindowsFormsApp.csproj", "{0A929468-5154-4180-853F-05F6E8A5F458}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LaisaiMotionService", "LaisaiMotionService\LaisaiMotionService.csproj", "{0C56CE15-56C4-456D-B945-9BEE557992D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0A929468-5154-4180-853F-05F6E8A5F458}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A929468-5154-4180-853F-05F6E8A5F458}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A929468-5154-4180-853F-05F6E8A5F458}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A929468-5154-4180-853F-05F6E8A5F458}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C56CE15-56C4-456D-B945-9BEE557992D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C56CE15-56C4-456D-B945-9BEE557992D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C56CE15-56C4-456D-B945-9BEE557992D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C56CE15-56C4-456D-B945-9BEE557992D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7823AA94-E5F3-40EF-8A38-83F2F8084C3F}
+	EndGlobalSection
+EndGlobal
